@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>trin trin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="stars"></div>
+  <div class="grain"></div>
+
+  <div class="wrap">
+    <div class="container">
+
+      <!-- Header with music box that reflows on mobile -->
+      <div class="header-row">
+        <header>
+          <a class="logo" href="#">
+            <div class="mark">
+              <!-- Custom flower/daylily mark -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="3" stroke="white" stroke-width="2"/>
+                <path d="M12 2c0 4-2 6-2 10M12 2c0 4 2 6 2 10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M2 12c4 0 6 2 10 2M2 12c4 0 6-2 10-2" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M22 12c-4 0-6 2-10 2M22 12c-4 0-6-2-10-2" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M12 22c0-4-2-6-2-10M12 22c0-4 2-6 2-10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <div class="logo-text">TRIN TRIN</div>
+              <div class="logo-sub">daylilies, cats & things i make</div>
+            </div>
+          </a>
+
+          <nav aria-label="primary">
+            <a href="#about">About</a>
+            <a href="#garden">Garden</a>
+            <a href="#cats">Cats</a>
+            <a href="#interests">Interests</a>
+          </nav>
+        </header>
+
+        <!-- Music Box - moves above header on mobile -->
+        <div class="music-box">
+          <div class="icon-wrap">
+            <!-- Music note SVG -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18V5l12-2v13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="6" cy="18" r="3" stroke="white" stroke-width="2"/>
+              <circle cx="18" cy="16" r="3" stroke="white" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="track-info">
+            <div class="track-label">Now Playing</div>
+            <div class="track-name">garden vibes</div>
+          </div>
+          <div class="controls">
+            <button class="ctrl-btn" id="playBtn" onclick="toggleMusic()" aria-label="Play/Pause">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="white" id="playIcon">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </button>
+          </div>
+          <audio id="bgMusic" loop autoplay>
+            <source src="assets/Summertime Official Visualizer - OVERSTREET.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+
+      <!-- Marquee Banner -->
+      <div class="banner">
+        <marquee scrollamount="4">
+          +++ welcome to trin trin's garden +++ 400+ daylily varieties +++ 1500+ seedlings +++ hybridizing dreams +++ asher, vader, ember & mabel +++ french terry enthusiast +++ claude is bae +++ bayesian breeding matrices +++ silly websites +++
+        </marquee>
+      </div>
+
+      <!-- Hero Section -->
+      <div class="hero">
+        <!-- Main Title Card -->
+        <div class="title-card">
+          <div class="kicker" id="welcomeMsg">welcome to my garden...</div>
+          <h1><span class="stretch">trin trin</span></h1>
+          <p class="tagline">
+            daylily hybridizer, cat person, sewing enthusiast. making new flower varieties and silly little websites.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#garden">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2C8 6 4 10 4 14a8 8 0 1016 0c0-4-4-8-8-12z" stroke="white" stroke-width="2"/>
+                <path d="M12 22v-8M8 18l4-4 4 4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              see the garden
+            </a>
+            <a class="btn" href="#cats">meet the cats</a>
+            <a class="btn" href="#interests">interests</a>
+          </div>
+
+          <!-- Hand-drawn doodle -->
+          <svg class="doodle" viewBox="0 0 520 380" fill="none" aria-hidden="true">
+            <!-- Flower petals -->
+            <ellipse cx="420" cy="80" rx="35" ry="55" stroke="white" stroke-width="3" opacity=".6" transform="rotate(-20 420 80)"/>
+            <ellipse cx="450" cy="100" rx="30" ry="50" stroke="white" stroke-width="3" opacity=".5" transform="rotate(15 450 100)"/>
+            <ellipse cx="400" cy="110" rx="28" ry="45" stroke="white" stroke-width="3" opacity=".55" transform="rotate(-45 400 110)"/>
+            <circle cx="420" cy="95" r="12" stroke="white" stroke-width="3" opacity=".7"/>
+            <!-- Stem -->
+            <path d="M420 107c0 40-10 80-30 120" stroke="white" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+            <path d="M395 170c-20-10-35-5-50 10" stroke="white" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+            <!-- Stars -->
+            <path d="M480 200l8-16 8 16 18 4-14 10 4 18-16-8-16 8 4-18-14-10 18-4z" stroke="white" stroke-width="2" opacity=".7"/>
+            <path d="M340 50l5-10 5 10 11 2-8 6 2 11-10-5-10 5 2-11-8-6 11-2z" stroke="white" stroke-width="2" opacity=".6"/>
+            <!-- Swirl -->
+            <path d="M470 280c20-15 35-35 30-60" stroke="white" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+            <!-- Cat silhouette hint -->
+            <path d="M100 320c10-20 15-30 25-35 5 10 10 15 20 15 10 0 15-5 20-15 10 5 15 15 25 35" stroke="white" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+            <path d="M105 290l10 15M165 290l-10 15" stroke="white" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+          </svg>
+        </div>
+
+        <!-- Flyer Panel -->
+        <aside class="flyer" id="garden">
+          <div>
+            <div class="label">The Collection</div>
+            <div class="big">daylily garden</div>
+            <div class="meta">
+              <span>400+ varieties</span>
+              <span>1500+ seedlings</span>
+              <span>hybridizing</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="label" style="margin-bottom:8px;">Current obsession</div>
+            <p class="sub" style="margin:0;">
+              using bayesian adaptive relationship matrices to find the best daylily parents ever. it's like matchmaking but for flowers.
+            </p>
+            <div class="cta-row" style="margin-top:12px;">
+              <span class="pill">hemerocallis</span>
+              <span class="pill">breeding</span>
+              <span class="pill">genetics</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Content Grid -->
+      <section class="grid" id="about">
+        <!-- About Card -->
+        <div class="card">
+          <h2>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="8" r="4" stroke="white" stroke-width="2"/>
+              <path d="M4 20c0-4 4-6 8-6s8 2 8 6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            about me
+          </h2>
+          <p class="sub">
+            hey, i'm trin trin. i love daylilies, my cats, clothing, and sewing. my favorite fabric is french terry.
+          </p>
+          <p class="sub">
+            i'm obsessed with hybridizing and making new daylily varieties. i have over 400 varieties in my collection and over 1500 seedlings.
+          </p>
+          <p class="sub" style="margin-bottom:0;">
+            i like making silly little websites that are fun. claude is bae but i do love me some python.
+          </p>
+          <img src="assets/garden.jpeg" alt="My garden" class="garden-img">
+        </div>
+
+        <!-- Cats Card -->
+        <div class="card" id="cats">
+          <h2>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 20c-4 0-7-2-7-5 0-2 1-3 2-4l-1-6 4 3h4l4-3-1 6c1 1 2 2 2 4 0 3-3 5-7 5z" stroke="white" stroke-width="2"/>
+              <path d="M4 5l3 6M20 5l-3 6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="9" cy="13" r="1" fill="white"/>
+              <circle cx="15" cy="13" r="1" fill="white"/>
+              <path d="M10 16c1 1 3 1 4 0" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            the cats
+          </h2>
+          <p class="sub">my four fuzzy companions who supervise all garden activities:</p>
+          <div class="cat-grid">
+            <div class="cat-item">
+              <img src="assets/asher.JPG" alt="Asher" class="cat-img">
+              <span class="cat-name">Asher</span>
+            </div>
+            <div class="cat-item">
+              <img src="assets/vader.JPG" alt="Vader" class="cat-img">
+              <span class="cat-name">Vader</span>
+            </div>
+            <div class="cat-item">
+              <img src="assets/ember.JPG" alt="Ember" class="cat-img">
+              <span class="cat-name">Ember</span>
+            </div>
+            <div class="cat-item">
+              <img src="assets/mabel.JPG" alt="Mabel" class="cat-img">
+              <span class="cat-name">Mabel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid" id="interests">
+        <!-- Stats Card -->
+        <div class="card">
+          <h2>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C8 6 4 10 4 14a8 8 0 1016 0c0-4-4-8-8-12z" stroke="white" stroke-width="2"/>
+              <path d="M12 22v-6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 13h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            garden stats
+          </h2>
+          <div class="stats-row">
+            <div class="stat">
+              <div class="stat-num">400+</div>
+              <div class="stat-label">varieties</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">1500+</div>
+              <div class="stat-label">seedlings</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">1</div>
+              <div class="stat-label">introduction</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">4</div>
+              <div class="stat-label">cats</div>
+            </div>
+          </div>
+          <a href="https://www.daylilydatabase.org/detail.php?id=204515&name=Baby%20Steps" target="_blank" class="intro-link">
+            <img src="assets/BABY_STEPS.png" alt="Baby Steps - First Introduction" class="intro-img">
+            <span>View my first introduction: Baby Steps</span>
+          </a>
+        </div>
+
+        <!-- Interests Card -->
+        <div class="card">
+          <h2>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            things i'm into
+          </h2>
+          <div class="tags">
+            <span class="pill">daylily hybridizing</span>
+            <span class="pill">sewing</span>
+            <span class="pill">french terry</span>
+            <span class="pill">python</span>
+            <span class="pill">bayesian stats</span>
+            <span class="pill">silly websites</span>
+            <span class="pill">claude</span>
+          </div>
+          <a href="hybridizer_network_viz_v4.html" class="btn primary" style="margin-top:14px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+              <circle cx="12" cy="12" r="3" fill="white"/>
+              <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="white" stroke-width="2"/>
+            </svg>
+            view my favorite daylily breeding program
+          </a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div>&copy; trin trin's garden</div>
+        <div>made with daylilies & determination</div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    // Personalized welcome
+    const visitorName = localStorage.getItem('visitorName');
+    if (visitorName) {
+      document.getElementById('welcomeMsg').textContent = `hey ${visitorName}, welcome to my garden...`;
+    }
+
+    // Music toggle
+    const audio = document.getElementById('bgMusic');
+    const playBtn = document.getElementById('playBtn');
+    const playIcon = document.getElementById('playIcon');
+    let isPlaying = false;
+
+    const playPath = '<path d="M8 5v14l11-7z"/>';
+    const pausePath = '<rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/>';
+
+    function toggleMusic() {
+      if (isPlaying) {
+        audio.pause();
+        playIcon.innerHTML = playPath;
+      } else {
+        audio.play();
+        playIcon.innerHTML = pausePath;
+      }
+      isPlaying = !isPlaying;
+    }
+
+    // Autoplay on page load
+    window.addEventListener('DOMContentLoaded', () => {
+      audio.play().then(() => {
+        isPlaying = true;
+        playIcon.innerHTML = pausePath;
+      }).catch(() => {
+        // Browser blocked autoplay, wait for first interaction
+        document.addEventListener('click', function autoplayOnce(e) {
+          if (e.target.closest('.ctrl-btn')) return;
+          if (!isPlaying && audio.src) {
+            audio.play().then(() => {
+              isPlaying = true;
+              playIcon.innerHTML = pausePath;
+            }).catch(() => {});
+          }
+        }, { once: true });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>enter trin trin's garden</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash-page">
+  <div class="bg"></div>
+  <div class="stars"></div>
+
+  <!-- Top Carousel - scrolls left -->
+  <div class="carousel-wrapper top">
+    <div class="carousel-track scroll-left">
+      <!-- First set -->
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <!-- Duplicate for seamless loop -->
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <!-- Triple for wider screens -->
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <!-- Quadruple for seamless -->
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+    </div>
+  </div>
+
+  <div class="splash">
+    <h1>trin trin's garden</h1>
+    <p class="subtitle">daylilies, cats, & things i make</p>
+
+    <form class="form-group" onsubmit="enterSite(event)">
+      <input type="text" id="visitorName" placeholder="what's your name?" autocomplete="off">
+      <button type="submit" class="enter-btn">enter the garden</button>
+    </form>
+
+    <p class="deco">~ 400+ daylily varieties & counting ~</p>
+  </div>
+
+  <!-- Bottom Carousel - scrolls right, reversed order -->
+  <div class="carousel-wrapper bottom">
+    <div class="carousel-track scroll-right">
+      <!-- First set (reversed) -->
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <!-- Duplicate for seamless loop -->
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <!-- Triple for wider screens -->
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+      <!-- Quadruple for seamless -->
+      <img src="assets/unk_var.jpg" alt="" class="carousel-img">
+      <img src="assets/starring_attraction.jpg" alt="" class="carousel-img">
+      <img src="assets/sdlg.jpg" alt="" class="carousel-img">
+      <img src="assets/purple_pilgrim.jpg" alt="" class="carousel-img">
+      <img src="assets/nuclear_meltdown.jpg" alt="" class="carousel-img">
+      <img src="assets/jackie_canner.jpg" alt="" class="carousel-img">
+      <img src="assets/cant_stop_smiling.jpg" alt="" class="carousel-img">
+    </div>
+  </div>
+
+  <script>
+    function enterSite(e) {
+      e.preventDefault();
+      const name = document.getElementById('visitorName').value.trim();
+      if (name) {
+        localStorage.setItem('visitorName', name);
+      }
+      window.location.href = 'home.html';
+    }
+  </script>
+</body>
+</html>
